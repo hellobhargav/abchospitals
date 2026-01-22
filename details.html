@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Details | ABC Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!--Navbar Starts Here-->
+    <nav class="navbar navbar-expand-lg sticky-top bg-white">
+        <div class="container">
+            <a href="" class="navbar-brand fw-bolder">
+                ABC <span class="text-primary">Multispecialty</span> Hospital
+            </a>
+            <button class="navbar-toggler" data-bs-target="#myNav" data-bs-toggle="collapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="myNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="nav-link">Doctors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--Navbar Ended Here-->
+    <!-- Page Header -->
+    <section class="bg-primary text-white py-5">
+        <div class="container text-center">
+            <h1 class="fw-bold">Doctor Profile</h1>
+            <p class="mb-0">Meet our experienced medical professional</p>
+        </div>
+    </section>
+
+    <!-- Doctor Details -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+
+                <!-- Doctor Image -->
+                <div class="col-md-4 text-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQchGW0KSrPcDXSdfa-iw2QvfGd7ULhWGwm-A&s"
+                        class="img-fluid rounded shadow" alt="Dr. Suresh Rao">
+                </div>
+
+                <!-- Doctor Info -->
+                <div class="col-md-8">
+                    <h2 class="fw-bold">Dr. Suresh Rao</h2>
+                    <h5 class="text-primary mb-3">Cardiologist</h5>
+
+                    <p class="text-muted">
+                        Dr. Suresh Rao is a highly experienced cardiologist with over 15 years of
+                        expertise in diagnosing and treating heart-related conditions. He is known
+                        for his patient-focused approach and commitment to preventive cardiology.
+                    </p>
+
+                    <div class="row mb-4">
+                        <div class="col-sm-6 mb-2">
+                            <i class="bi bi-award-fill text-primary me-2"></i>
+                            <strong>Experience:</strong> 15+ Years
+                        </div>
+                        <div class="col-sm-6 mb-2">
+                            <i class="bi bi-mortarboard-fill text-primary me-2"></i>
+                            <strong>Qualification:</strong> MD, DM (Cardiology)
+                        </div>
+                        <div class="col-sm-6 mb-2">
+                            <i class="bi bi-hospital-fill text-primary me-2"></i>
+                            <strong>Department:</strong> Cardiology
+                        </div>
+                        <div class="col-sm-6 mb-2">
+                            <i class="bi bi-clock-fill text-primary me-2"></i>
+                            <strong>Consultation Time:</strong> 10:00 AM – 4:00 PM
+                        </div>
+                    </div>
+
+                    <a href="#appointment" class="btn btn-primary px-4">
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specializations -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h3 class="fw-bold mb-4">Specializations</h3>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">Heart Disease Management</li>
+                <li class="list-group-item">Preventive Cardiology</li>
+                <li class="list-group-item">ECG & Echocardiography</li>
+                <li class="list-group-item">Hypertension Treatment</li>
+                <li class="list-group-item">Lifestyle & Diet Counseling</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h3 class="fw-bold">Book an Appointment</h3>
+                <p class="text-muted">
+                    Schedule a consultation with Dr. Suresh Rao
+                </p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <form class="bg-white p-4 shadow rounded">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Preferred Date</label>
+                                <input type="date" class="form-control">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Preferred Time</label>
+                                <input type="time" class="form-control">
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" rows="3"></textarea>
+                            </div>
+
+                            <div class="col-12 text-center">
+                                <button class="btn btn-primary px-5">
+                                    Confirm Appointment
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-light pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- About Hospital -->
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">ABC Multispecialty Hospital</h5>
+                    <p class="text-muted">
+                        Providing trusted, compassionate, and advanced healthcare services with a
+                        patient-first approach.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-2">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted text-decoration-none">Home</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">About Us</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Services</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Doctors</a></li>
+                        <li><a href="#" class="text-muted text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Our Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="text-muted">General Medicine</li>
+                        <li class="text-muted">Cardiology</li>
+                        <li class="text-muted">Orthopedics</li>
+                        <li class="text-muted">Diagnostics</li>
+                        <li class="text-muted">Emergency Care</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-md-3">
+                    <h5 class="fw-bold mb-3">Contact Us</h5>
+                    <p class="text-muted mb-1">📍 Hyderabad, Telangana</p>
+                    <p class="text-muted mb-1">📞 +91 98765 43210</p>
+                    <p class="text-muted">✉ contact@abchospital.com</p>
+                </div>
+
+            </div>
+
+            <hr class="border-secondary mt-4">
+
+            <!-- Bottom Footer -->
+            <div class="text-center text-muted">
+                © 2025 ABC Multispecialty Hospital. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+.banner1,
+.banner2,
+.banner3 {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+}
+
+.banner1 {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.465), rgba(0, 0, 0, 0.491)), url('assets/doctors.jpg');
+}
+
+.banner2 {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.465), rgba(0, 0, 0, 0.491)), url('assets/operation.jpg');
+}
+
+.banner3 {
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.465), rgba(0, 0, 0, 0.491)), url('assets/wheelchair.avif');
+}
+
+.carousel h1 {
+    font-weight: 900;
+}
+
+nav {
+    border-bottom: 1px solid grey;
+}
+
+.nav-link {
+    margin: 10px;
+    text-align: center;
+}
+
+.nav-link:hover {
+    background-color: #0D6EFD;
+    color: white;
+}
+
+.card-img {
+    overflow: hidden;
+    height: 300px;
+}
+
+.card-img>img {
+    height: 100%;
+    object-fit: cover;
+    transition-duration: 1s;
+}
+
+.card-img>img:hover {
+    transform: scale(1.2);
+}
